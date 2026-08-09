@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+backend/.model_cache/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Misc
+.DS_Store
+*.log
