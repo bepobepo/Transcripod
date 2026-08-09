@@ -9,7 +9,7 @@ from pathlib import Path
 import feedparser
 import requests
 
-_USER_AGENT = "Transcripod/0.1 (+https://github.com/bepobepo/Transcripod-)"
+_USER_AGENT = "Transcripod/0.1 (+https://github.com/bepobepo/Transcripod)"
 _DOWNLOAD_TIMEOUT = 30
 _MAX_DOWNLOAD_BYTES = 60 * 1024 * 1024  # 60 MB safety cap for demo downloads
 
